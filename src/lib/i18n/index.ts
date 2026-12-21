@@ -2,7 +2,7 @@ export const translations = {
 	pt_BR: {
 		site: {
 			title: 'Pórtico Reformas',
-			description: 'Reforma residencial em Porto Alegre e região com prazo e orçamento garantidos',
+			description: 'Reforma residencial em Porto Alegre e região com cronograma claro e orçamento garantido',
 		},
 		nav: {
 			home: 'Home',
@@ -18,13 +18,13 @@ export const translations = {
 			backToServices: 'Voltar para Serviços',
 		},
 		home: {
-			seoTitle: 'Pórtico Reformas - Sua reforma em Porto Alegre e região com prazo e orçamento garantidos',
-			seoDescription: 'Antes de reformar, a gente entende como você vive. Reforma residencial em Porto Alegre e região com planejamento inteligente, prazo garantido e orçamento fixo em contrato.',
+			seoTitle: 'Pórtico Reformas - Sua reforma em Porto Alegre e região com cronograma claro e orçamento garantido',
+			seoDescription: 'Antes de reformar, a gente entende como você vive. Reforma residencial em Porto Alegre e região com planejamento inteligente, cronograma claro e orçamento fixo em contrato.',
 			contactSubtitle: 'Escolha como prefere falar com a gente',
 			hero: {
 				headline: 'Antes de reformar, a gente entende como você vive',
 				subheadline:
-					'A sua reforma em Porto Alegre e região com prazo e orçamento garantidos em contrato',
+					'A sua reforma em Porto Alegre e região com cronograma claro e orçamento garantido em contrato',
 			},
 		},
 		services: {
